@@ -1,8 +1,8 @@
-﻿# Cria a Grade de Fotos
+﻿# Criação de Grade para Impressão de Banner
 
-**Gerador de grades e banners fotográficos — versão 4**
+**Gerador de grades de banners fotográficos — versão 4**
 
-Aplicativo desktop para organizar fotografias e gerar composições em grade, com opções de personalização e exportação.
+Aplicativo desktop para organizar fotografias e gerar composições em grade de Banner, com opções de personalização e exportação. otimizando o máximo de espaço possível com a menor perca de Lona, com Filtros de pasta para melhor organização em lote.
 
 ## Funcionalidades
 

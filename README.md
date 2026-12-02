@@ -1,5 +1,7 @@
 # Cria a Grade de Fotos
 
+![Interface do Gerador de Grades e Banners](screenshots/interface.png)
+
 Aplicativo para Windows que organiza fotografias e cria grades para impressão de banners, com personalização e exportação.
 
 ## Versões disponíveis

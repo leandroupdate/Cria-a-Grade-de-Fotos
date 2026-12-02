@@ -1,37 +1,57 @@
-﻿# Criação de Grade para Impressão de Banner
+# Cria a Grade de Fotos
 
-**Gerador de grades de banners fotográficos — versão 4**
+Aplicativo para Windows que organiza fotografias e cria grades para impressão de banners, com personalização e exportação.
 
-Aplicativo desktop para organizar fotografias e gerar composições em grade de Banner, com opções de personalização e exportação. otimizando o máximo de espaço possível com a menor perca de Lona, com Filtros de pasta para melhor organização em lote.
+## Versões disponíveis
+
+- **v5.0.0 (mais recente):** código-fonte Python e executável para Windows disponíveis na página de Releases.
+- **v4.0.0:** versão anterior, mantida na página de Releases.
 
 ## Funcionalidades
 
-- Criação de grades de fotos otimizadas.
-- Opção de traçado/borda ao redor das fotos.
+- Criação de grades de fotos otimizadas para impressão.
+- Opções de traçado e borda ao redor das fotos.
 - Recorte automático e ajustes manuais da última grade por tamanho.
-- Inclusão de textos e informações nas fotos.
+- Inclusão e personalização de textos e informações nas fotos.
 - Exportação em lote de grades em JPG.
 - Exportação de PDFs combinados ou individuais.
+- Pré-visualização e ajustes do layout.
+
+## Baixar e instalar
+
+Acesse [Releases](https://github.com/leandroupdate/Cria-a-Grade-de-Fotos/releases) e baixe o arquivo executável da versão desejada. Para a versão 5, use **Cria a Grade de Fotos v5.exe**.
+
+O código-fonte da versão 5 também está disponível neste repositório em `Cria a Grade de Fotos v5.py`.
+
+## Executar pelo código-fonte
+
+Requisitos: Windows e Python 3.
+
+Instale as bibliotecas necessárias:
+
+```powershell
+py -m pip install ttkbootstrap Pillow reportlab
+```
+
+Execute:
+
+```powershell
+py ".\Cria a Grade de Fotos v5.py"
+```
 
 ## Tecnologias
 
 - Python
-- Tkinter e ttkbootstrap
+- Tkinter / ttkbootstrap
 - Pillow
 - ReportLab
 
-## Situação do projeto
+## Contribuições
 
-Este repositório é uma página pública de apresentação do projeto. O código-fonte da versão 4 é mantido em repositório privado e não está disponível publicamente.
+Sugestões, relatos de problemas e melhorias são bem-vindos. Consulte [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir uma Issue ou Pull Request.
 
-**Autor:** leandroupdate
+## Licença
 
-## Uso e direitos
+Este projeto está sob a [Apache License 2.0](LICENSE).
 
-© 2026 leandroupdate. Todos os direitos reservados.
-
-A publicação desta página não concede permissão para copiar, redistribuir, modificar ou comercializar o código-fonte ou o aplicativo. Para solicitar autorização de uso, entre em contato pelo perfil do GitHub.
-
----
-
-*Imagens demonstrativas e instruções detalhadas poderão ser adicionadas futuramente.*
+**Autor:** [@leandroupdate](https://github.com/leandroupdate)

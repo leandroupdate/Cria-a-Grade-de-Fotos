@@ -1,45 +1,34 @@
-# Cria a Grade de Fotos
+﻿# Criador de Grade de Fotos
 
-![Interface do Gerador de Grades e Banners](screenshots/interface.png)
+![Interface do Criador de Grade de Fotos v6](screenshots/interface-v6.png)
 
-Aplicativo para Windows que organiza fotografias e cria grades para impressão de banners, com personalização e exportação.
+Aplicativo para Windows que organiza fotografias e cria grades para impressão, com presets, pré-visualização e exportação em lote.
 
-## Versões disponíveis
+## Versões
 
-- **v5.0.0 (mais recente):** código-fonte Python e executável para Windows disponíveis na página de Releases.
-- **v4.0.0:** versão anterior, mantida na página de Releases.
+- **v6.0.0 (atual):** nova interface e recursos de presets, composição de grades verticais/horizontais, exportações JPEG/PDF e integração com Google Drive.
+- **v5.0.0:** versão anterior, mantida no histórico e nas Releases.
+- **v4.0.0:** versão anterior, mantida nas Releases.
 
-## Funcionalidades
+## Baixar
 
-- Criação de grades de fotos otimizadas para impressão.
-- Opções de traçado e borda ao redor das fotos.
-- Recorte automático e ajustes manuais da última grade por tamanho.
-- Inclusão e personalização de textos e informações nas fotos.
-- Exportação em lote de grades em JPG.
-- Exportação de PDFs combinados ou individuais.
-- Pré-visualização e ajustes do layout.
+Acesse [Releases](https://github.com/leandroupdate/Cria-a-Grade-de-Fotos/releases) e baixe o executável **Criador de Grade de Fotos V6.exe**.
 
-## Baixar e instalar
+## Código-fonte
 
-Acesse [Releases](https://github.com/leandroupdate/Cria-a-Grade-de-Fotos/releases) e baixe o arquivo executável da versão desejada. Para a versão 5, use **Cria a Grade de Fotos v5.exe**.
-
-O código-fonte da versão 5 também está disponível neste repositório em `Cria a Grade de Fotos v5.py`.
+O código da versão atual está no arquivo Cria a Grade de Fotos v6.py. O código das versões anteriores foi mantido para consulta.
 
 ## Executar pelo código-fonte
 
-Requisitos: Windows e Python 3.
+Requisitos: Windows e Python 3.14 (ou compatível).
 
-Instale as bibliotecas necessárias:
-
-```powershell
+Instale as dependências com:
 py -m pip install ttkbootstrap Pillow reportlab
-```
 
-Execute:
+Execute com:
+py ".\Cria a Grade de Fotos v6.py"
 
-```powershell
-py ".\Cria a Grade de Fotos v5.py"
-```
+O suporte ao renderizador Direct2D é opcional; quando disponível, o aplicativo pode utilizá-lo.
 
 ## Tecnologias
 
@@ -47,10 +36,7 @@ py ".\Cria a Grade de Fotos v5.py"
 - Tkinter / ttkbootstrap
 - Pillow
 - ReportLab
-
-## Contribuições
-
-Sugestões, relatos de problemas e melhorias são bem-vindos. Consulte [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir uma Issue ou Pull Request.
+- Google Drive API (integração opcional)
 
 ## Licença
 

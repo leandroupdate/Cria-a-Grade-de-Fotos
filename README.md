@@ -1,4 +1,4 @@
-﻿# Criador de Grade de Fotos
+# Criador de Grade de Fotos
 
 ![Interface do Criador de Grade de Fotos v6](screenshots/interface-v6.png)
 
@@ -12,7 +12,9 @@ Aplicativo para Windows que organiza fotografias e cria grades para impressão, 
 
 ## Baixar
 
-Acesse [Releases](https://github.com/leandroupdate/Cria-a-Grade-de-Fotos/releases) e baixe o executável **Criador de Grade de Fotos V6.exe**.
+Acesse [Releases](https://github.com/leandroupdate/Cria-a-Grade-de-Fotos/releases) e escolha:
+- **Criador.de.Grade.de.Fotos.V6.exe:** versão padrão.
+- **Criador.de.Grade.de.Fotos.V6.OAuth.exe:** versão que permite a cada usuário autorizar sua própria conta Google para o Drive.
 
 ## Código-fonte
 
@@ -23,7 +25,7 @@ O código da versão atual está no arquivo Cria a Grade de Fotos v6.py. O códi
 Requisitos: Windows e Python 3.14 (ou compatível).
 
 Instale as dependências com:
-py -m pip install ttkbootstrap Pillow reportlab
+py -m pip install ttkbootstrap Pillow reportlab google-api-python-client google-auth-httplib2 google-auth-oauthlib
 
 Execute com:
 py ".\Cria a Grade de Fotos v6.py"
@@ -36,7 +38,7 @@ O suporte ao renderizador Direct2D é opcional; quando disponível, o aplicativo
 - Tkinter / ttkbootstrap
 - Pillow
 - ReportLab
-- Google Drive API (integração opcional)
+- Google Drive API (integração opcional com OAuth)
 
 ## Licença
 
